@@ -4,6 +4,15 @@
 
 Independent AI researcher and developer in Abu Dhabi, with a background in cinematography.
 
+**For developers and researchers working on Arabic text, speech or AI video:** [try arabic-lint](https://github.com/Syamjith-NK/arabic-lint) or [explore the research](https://syamjithnk.com/research).
+
+### Start here
+
+- **Arabic text:** [arabic-lint](https://github.com/Syamjith-NK/arabic-lint) finds text that was corrupted before storage and code that will corrupt it. The pypdf Arabic-Indic digit extraction fix was merged and released.
+- **Arabic speech:** [ArNum-TTS](https://huggingface.co/datasets/syamjithnk/arnum-tts) recovered 11/15 Western-digit numbers and 1/15 Arabic-Indic numbers after synthesis and transcription. This is a small, controlled test of one engine and voice, not a general performance estimate.
+- **AI video:** [shotdrift](https://github.com/Syamjith-NK/shotdrift) checks whether a video made the requested camera move from pixels alone. Checks that failed on real footage were removed rather than tuned.
+   
+    
 [Website](https://syamjithnk.com) · [Research](https://syamjithnk.com/research) · [Evidence](https://syamjithnk.com/evidence) · [Hugging Face](https://huggingface.co/syamjithnk) · [Writing](https://syamjith-nk.github.io)
 
 <a href="https://huggingface.co/datasets/syamjithnk/arnum-tts">
